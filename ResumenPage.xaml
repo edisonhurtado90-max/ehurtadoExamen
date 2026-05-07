@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ehurtadoExamen.ResumenPage">
+
+    <VerticalStackLayout Padding="20">
+
+        <Label x:Name="lblUsuario"/>
+
+        <Label Text="RESUMEN"
+               FontSize="20"
+               HorizontalOptions="Center"/>
+
+        <Label x:Name="lblNombre"/>
+        <Label x:Name="lblApellido"/>
+        <Label x:Name="lblEdad"/>
+        <Label x:Name="lblFecha"/>
+        <Label x:Name="lblCiudad"/>
+        <Label x:Name="lblPais"/>
+        <Label x:Name="lblMonto"/>
+        <Label x:Name="lblPagoMensual"/>
+        <Label x:Name="lblTotal"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>

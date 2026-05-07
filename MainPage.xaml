@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ehurtadoExamen.MainPage">
+
+    <VerticalStackLayout Padding="20">
+
+        <!-- TÍTULO -->
+        <Label Text="LOGIN"
+               TextColor="Red"
+               FontSize="20"
+               HorizontalOptions="Center"/>
+
+        <!-- LOGO -->
+        <Image Source="dotnet_bot.png"
+               HeightRequest="120"
+               HorizontalOptions="Center"/>
+
+        <!-- GRID -->
+        <Grid RowDefinitions="Auto,Auto"
+              ColumnDefinitions="*,*">
+
+            <Label Text="Usuario:" Grid.Row="0" Grid.Column="0"/>
+
+            <Entry x:Name="txtUsuario"
+                   Grid.Row="0"
+                   Grid.Column="1"/>
+
+            <Label Text="Contraseña:"
+                   Grid.Row="1"
+                   Grid.Column="0"/>
+
+            <Entry x:Name="txtPassword"
+                   IsPassword="True"
+                   Grid.Row="1"
+                   Grid.Column="1"/>
+        </Grid>
+
+        <!-- BOTÓN -->
+        <Button Text="Iniciar sesión"
+                Clicked="BtnLogin_Clicked"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ehurtadoExamen.RegistroPage">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="20">
+
+            <Label x:Name="lblUsuario"/>
+
+            <Label Text="REGISTRO"
+                   FontSize="20"
+                   HorizontalOptions="Center"/>
+
+            <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto"
+                  ColumnDefinitions="*,*">
+
+                <Label Text="Fecha:"
+                       Grid.Row="0"
+                       Grid.Column="0"/>
+
+                <DatePicker x:Name="fecha"
+                            Grid.Row="0"
+                            Grid.Column="1"/>
+
+                <Label Text="País:"
+                       Grid.Row="1"
+                       Grid.Column="0"/>
+
+                <Picker x:Name="pickerPais"
+                        Grid.Row="1"
+                        Grid.Column="1"/>
+
+                <Label Text="Ciudad:"
+                       Grid.Row="2"
+                       Grid.Column="0"/>
+
+                <Picker x:Name="pickerCiudad"
+                        Grid.Row="2"
+                        Grid.Column="1"/>
+
+                <Label Text="Monto Inicial:"
+                       Grid.Row="3"
+                       Grid.Column="0"/>
+
+                <Entry x:Name="txtMonto"
+                       Grid.Row="3"
+                       Grid.Column="1"/>
+
+                <Label Text="Pago mensual:"
+                       Grid.Row="4"
+                       Grid.Column="0"/>
+
+                <Entry x:Name="txtPagoMensual"
+                       IsEnabled="False"
+                       Grid.Row="4"
+                       Grid.Column="1"/>
+
+            </Grid>
+
+            <Button Text="Calcular Pago"
+                    Clicked="CalcularPago_Clicked"/>
+
+            <Grid ColumnDefinitions="*,*,*">
+
+                <Entry x:Name="txtNombre"
+                       Placeholder="Nombre"/>
+
+                <Entry x:Name="txtApellido"
+                       Placeholder="Apellido"
+                       Grid.Column="1"/>
+
+                <Entry x:Name="txtEdad"
+                       Placeholder="Edad"
+                       Grid.Column="2"/>
+
+            </Grid>
+
+            <Button Text="Ver Resumen"
+                    Clicked="VerResumen_Clicked"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
